@@ -1,0 +1,66 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "should_save": { "type": "boolean" },
+    "field": {
+      "type": "string",
+      "enum": [
+        "경제",
+        "정치",
+        "IT",
+        "사회",
+        "국제",
+        "오피니언",
+        "종합",
+        "생활금융",
+        "부동산",
+        "라이프스타일",
+        "산업",
+        "문화예술교육"
+      ]
+    },
+    "importance_score": { "type": "integer", "minimum": 1, "maximum": 10 },
+    "keywords": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 0,
+      "maxItems": 8
+    },
+    "one_liner": { "type": "string" },
+
+    "summary": { "type": "string" },
+    "key_points": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 3,
+      "maxItems": 5
+    },
+
+    "easy_explain": { "type": "string" },
+    "context": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 2,
+      "maxItems": 4
+    },
+    "why_it_matters": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 2,
+      "maxItems": 4
+    }
+  },
+  "required": [
+    "should_save",
+    "field",
+    "importance_score",
+    "keywords",
+    "one_liner",
+    "summary",
+    "key_points",
+    "easy_explain",
+    "context",
+    "why_it_matters"
+  ]
+}

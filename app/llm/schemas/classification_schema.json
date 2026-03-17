@@ -1,0 +1,39 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "should_keep": { "type": "boolean" },
+    "category": { "type": "string" },
+    "importance_score": { "type": "integer", "minimum": 1, "maximum": 10 },
+    "one_liner": { "type": "string" },
+    "summary": { "type": "string" },
+    "key_points": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 3,
+      "maxItems": 5
+    },
+    "key_numbers": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 0,
+      "maxItems": 5
+    },
+    "trigger_keywords": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 0,
+      "maxItems": 6
+    }
+  },
+  "required": [
+    "should_keep",
+    "category",
+    "importance_score",
+    "one_liner",
+    "summary",
+    "key_points",
+    "key_numbers",
+    "trigger_keywords"
+  ]
+}

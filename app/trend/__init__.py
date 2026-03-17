@@ -1,0 +1,1 @@
+"""Trend signals and watchlist."""
